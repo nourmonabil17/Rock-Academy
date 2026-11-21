@@ -1,0 +1,55 @@
+:root{--red:#d90429;--dark:#0d0d0f;--card:#1a1a1f;--gold:#ffb703;--text:#f4f4f5;--muted:#9a9aa5;--green:#2ecc71;--orange:#ff9f1c}
+*{box-sizing:border-box;margin:0;font-family:Tahoma,Arial,sans-serif}
+body{background:radial-gradient(circle at top,#2a0a10,var(--dark) 55%);color:var(--text);min-height:100vh}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 24px;background:linear-gradient(90deg,var(--red),#7a0218);border-bottom:4px solid var(--gold)}
+.logo{font-size:26px;font-weight:900;letter-spacing:1px}.logo span{color:var(--gold)}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:14px 24px}
+nav button,.btn{background:var(--card);color:var(--text);border:2px solid #333;padding:10px 18px;border-radius:10px;cursor:pointer;font-size:15px;font-weight:bold;transition:.2s}
+nav button:hover,.btn:hover{border-color:var(--gold)}
+nav button.active,.btn.primary{background:var(--red);border-color:var(--red)}
+.btn.gold{background:var(--gold);color:#000;border-color:var(--gold)}
+.btn.danger{background:transparent;border-color:var(--red);color:var(--red)}
+main{padding:10px 24px 40px;max-width:1200px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-bottom:20px}
+.stat{background:var(--card);border-radius:14px;padding:20px;border-top:5px solid var(--red);text-align:center}
+.stat b{display:block;font-size:34px;margin-top:6px;color:var(--gold)}
+.stat.g{border-color:var(--green)}.stat.o{border-color:var(--orange)}.stat.r{border-color:var(--red)}
+.card{background:var(--card);border-radius:14px;padding:20px;margin-bottom:20px}
+h2{margin-bottom:14px;color:var(--gold)}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;align-items:end}
+label{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:5px}
+input,select{background:#0d0d0f;color:var(--text);border:2px solid #333;border-radius:8px;padding:10px;font-size:15px}
+input:focus,select:focus{outline:none;border-color:var(--red)}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{background:#26262d;color:var(--gold);padding:12px;text-align:right;white-space:nowrap}
+td{padding:12px;border-bottom:1px solid #2c2c33;white-space:nowrap}
+tr:hover td{background:#202027}
+.badge{padding:4px 12px;border-radius:20px;font-size:13px;font-weight:bold}
+.paid{background:#123d24;color:var(--green)}.partial{background:#4a3205;color:var(--orange)}.unpaid{background:#4a0d17;color:#ff5470}
+.present{background:var(--green);color:#000}.absent{background:#4a0d17;color:#ff5470}
+.toggle{border:none;padding:8px 20px;border-radius:20px;cursor:pointer;font-weight:bold;font-size:14px}
+.login{max-width:380px;margin:12vh auto;background:var(--card);padding:34px;border-radius:18px;text-align:center;border-top:6px solid var(--gold)}
+.login h1{font-size:34px;margin-bottom:6px}.login h1 span{color:var(--red)}
+.login form{display:flex;flex-direction:column;margin-top:20px}
+.err{color:#ff5470;margin-top:10px}
+.toolbar{display:flex;gap:12px;align-items:end;margin-bottom:14px;flex-wrap:wrap}
+
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.75);display:flex;align-items:center;justify-content:center;padding:16px;z-index:99}
+.box{background:var(--card);border-radius:16px;padding:24px;width:100%;max-width:480px;max-height:90vh;overflow:auto;border-top:6px solid var(--gold)}
+.hrow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid #2c2c33}
+.hrow .btn{padding:4px 12px;font-size:13px}
+
+/* ---------- رياضات / مدربين ---------- */
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.chip{background:#0d0d0f;color:var(--text);border:2px solid #333;padding:12px 18px;border-radius:12px;cursor:pointer;font-size:15px;font-weight:bold;transition:.2s}
+.chip:hover{border-color:var(--gold)}
+.chip.sel{background:var(--red);border-color:var(--gold)}
+.ask{color:var(--gold);font-weight:bold;margin-bottom:10px}
+.checks{display:flex;gap:8px;flex-wrap:wrap}
+.checks label{flex-direction:row;align-items:center;gap:6px;background:#0d0d0f;border:2px solid #333;border-radius:8px;padding:8px 10px;color:var(--text);cursor:pointer}
+.checks input{padding:0;width:auto}
+.tag{display:inline-block;background:#26262d;color:var(--gold);padding:3px 10px;border-radius:14px;font-size:12px;margin:2px}
+.split{background:#0d0d0f;border:2px dashed #333;border-radius:10px;padding:10px 14px;margin:12px 0;font-size:14px;color:var(--muted)}
+.split b{color:var(--gold)}
+.muted{color:var(--muted)}
